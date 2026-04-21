@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rafael Marques – Portfólio Profissional | Segurança da Informação & Infraestrutura de Redes" />
+  <meta name="author" content="Rafael Marques" />
+  <title>Rafael Marques | Security Engineer</title>
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Inter:wght@300;400;500;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN – Simulação de terminal / acesso ao sistema
+  ============================================================ -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-container">
+      <div class="loader-header">
+        <span class="loader-bracket">[</span>
+        <span class="loader-title">SYS_ACCESS</span>
+        <span class="loader-bracket">]</span>
+      </div>
+      <div class="loader-lines" id="loader-lines"></div>
+      <div class="loader-progress-bar">
+        <div class="loader-progress-fill" id="loader-fill"></div>
+      </div>
+      <p class="loader-ready" id="loader-ready">▶ ACCESS GRANTED – Initializing portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       PARTÍCULAS DE FUNDO
+  ============================================================ -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============================================================
+       NAVEGAÇÃO
+  ============================================================ -->
+  <header id="main-header">
+    <nav class="nav-container" role="navigation" aria-label="Menu principal">
+      <a href="#home" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>RM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"        class="nav-link" data-section="home">Início</a></li>
+        <li><a href="#about"       class="nav-link" data-section="about">Sobre</a></li>
+        <li><a href="#experience"  class="nav-link" data-section="experience">Experiência</a></li>
+        <li><a href="#skills"      class="nav-link" data-section="skills">Competências</a></li>
+        <li><a href="#lab"         class="nav-link nav-link-highlight" data-section="lab">Laboratório</a></li>
+        <li><a href="#projects"    class="nav-link" data-section="projects">Projetos</a></li>
+        <li><a href="#education"   class="nav-link" data-section="education">Educação</a></li>
+        <li><a href="#blog"        class="nav-link" data-section="blog">Conteúdo</a></li>
+        <li><a href="#contact"     class="nav-link" data-section="contact">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         SEÇÃO 1 – HOME / HERO
+    ============================================================ -->
+    <section id="home" class="section section-hero">
+      <div class="hero-content">
+        <p class="hero-greeting fade-in-up">// Bem-vindo ao meu portfólio</p>
+        <h1 class="hero-name fade-in-up delay-1">Rafael Marques</h1>
+
+        <!-- Texto com efeito typewriter -->
+        <div class="hero-typewriter fade-in-up delay-2" aria-live="polite">
+          <span id="typewriter-text"></span><span class="cursor" aria-hidden="true">█</span>
+        </div>
+
+        <p class="hero-description fade-in-up delay-3">
+          Profissional de Segurança da Informação com experiência em infraestrutura de redes e
+          implementação de controles de segurança em ambientes corporativos. Baseado em
+          <span class="highlight">Jundiaí – SP</span>.
+        </p>
+
+        <div class="hero-buttons fade-in-up delay-4">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-folder-open" aria-hidden="true"></i> Ver Projetos
+          </a>
+          <a href="#lab" class="btn btn-secondary">
+            <i class="fas fa-flask" aria-hidden="true"></i> Laboratório
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fas fa-terminal" aria-hidden="true"></i> Contato
+          </a>
+        </div>
+
+        <!-- Badges de status -->
+        <div class="hero-badges fade-in-up delay-5">
+          <span class="badge badge-green"><i class="fas fa-circle" aria-hidden="true"></i> Disponível para novas oportunidades</span>
+          <span class="badge badge-blue"><i class="fas fa-shield-alt" aria-hidden="true"></i> Blue Team &amp; Pentest</span>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-indicator" aria-label="Rolar para próxima seção">
+        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 2 – SOBRE MIM
+    ============================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">01 // about_me</span>
+          <h2 class="section-title">Sobre Mim</h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- Foto / Avatar -->
+          <div class="about-avatar-col reveal">
+            <div class="avatar-wrapper">
+              <div class="avatar-frame">
+                <div class="avatar-icon-placeholder">
+                  <i class="fas fa-user-secret" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="avatar-info">
+                <p><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Jundiaí – SP, Brasil</p>
+                <p><i class="fas fa-briefcase" aria-hidden="true"></i> Security Analyst Jr.</p>
+                <p><i class="fas fa-language" aria-hidden="true"></i> PT-BR / EN (Intermediário)</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto -->
+          <div class="about-text-col reveal delay-1">
+            <p class="about-paragraph">
+              Sou um profissional de <strong>Segurança da Informação e Infraestrutura de Redes</strong>
+              movido pela curiosidade técnica e pelo desafio constante de proteger ambientes digitais.
+              Minha trajetória combina experiência militar, suporte corporativo e visão estratégica
+              desenvolvida no marketing digital.
+            </p>
+            <p class="about-paragraph">
+              No <strong>Exército Brasileiro</strong>, atuei em ambiente crítico de alta exigência
+              operacional, o que forjou disciplina, confiabilidade e capacidade de tomada de decisão
+              sob pressão. Atualmente, na <strong>Kothe S.A.</strong>, estruturo políticas de segurança,
+              gerencio redes corporativas e implemento controles de mitigação de riscos.
+            </p>
+            <p class="about-paragraph">
+              Meu objetivo é crescer tanto na <span class="highlight">segurança ofensiva</span>
+              (pentest, Red Team) quanto na <span class="highlight">segurança defensiva</span>
+              (Blue Team, SOC), com preparação ativa para certificações como <strong>eJPT</strong> e
+              trilha CompTIA Security+.
+            </p>
+
+            <!-- Perfil em cards -->
+            <div class="profile-traits">
+              <div class="trait-card">
+                <i class="fas fa-brain" aria-hidden="true"></i>
+                <span>Analítico</span>
+              </div>
+              <div class="trait-card">
+                <i class="fas fa-cogs" aria-hidden="true"></i>
+                <span>Técnico</span>
+              </div>
+              <div class="trait-card">
+                <i class="fas fa-search" aria-hidden="true"></i>
+                <span>Investigativo</span>
+              </div>
+              <div class="trait-card">
+                <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                <span>Confiável</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 3 – EXPERIÊNCIA PROFISSIONAL
+    ============================================================ -->
+    <section id="experience" class="section section-dark">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">02 // experience</span>
+          <h2 class="section-title">Experiência Profissional</h2>
+        </header>
+
+        <div class="timeline">
+
+          <!-- Experiência 1: Kothe S.A. -->
+          <article class="timeline-item reveal" data-company="KOTHE">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fas fa-building-shield"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-group">
+                  <h3 class="job-title">Analista de Segurança da Informação & Infraestrutura</h3>
+                  <p class="company-name">Kothe S.A.</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> Out/2025 – Atual</span>
+                  <span class="timeline-badge active">Atual</span>
+                </div>
+              </div>
+
+              <p class="timeline-summary">
+                Responsável pela segurança da informação e infraestrutura de redes em ambiente corporativo,
+                com foco em documentação, mitigação de riscos e continuidade operacional.
+              </p>
+
+              <ul class="timeline-achievements">
+                <li>
+                  <span class="ach-icon"><i class="fas fa-file-shield" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Documentação e Políticas de Segurança:</strong> Estruturação e padronização de
+                    documentação técnica de segurança (PSI, procedimentos de backup, resposta a incidentes),
+                    reduzindo ambiguidades operacionais e acelerando a resposta a eventos críticos.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Troubleshooting de Redes Corporativas:</strong> Diagnóstico e resolução de
+                    falhas em ambientes TCP/IP com switches gerenciáveis, VLANs e roteamento, garantindo
+                    disponibilidade contínua da infraestrutura.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-camera-security" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Administração de CFTV:</strong> Configuração, monitoramento e manutenção de
+                    sistemas de vigilância corporativa com integração à rede IP, aumentando a cobertura
+                    de segurança física do ambiente.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-triangle-exclamation" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Prevenção e Análise de Incidentes:</strong> Suporte à identificação e análise
+                    de eventos de segurança, implementando controles preventivos e contribuindo para a
+                    redução da superfície de ataque da organização.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-lock" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Implementação de Controles de Segurança:</strong> Aplicação de políticas de
+                    controle de acesso, hardening de endpoints e segmentação de rede para mitigação
+                    de riscos internos e externos.
+                  </div>
+                </li>
+              </ul>
+
+              <div class="timeline-tags">
+                <span class="tag">Segurança Corporativa</span>
+                <span class="tag">CFTV IP</span>
+                <span class="tag">Políticas de SI</span>
+                <span class="tag">VLANs</span>
+                <span class="tag">Troubleshooting</span>
+                <span class="tag">Hardening</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experiência 2: Exército Brasileiro -->
+          <article class="timeline-item reveal delay-1" data-company="EXERCITO">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fas fa-star-and-crescent"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-group">
+                  <h3 class="job-title">Telemática – Infraestrutura e Comunicações</h3>
+                  <p class="company-name">Exército Brasileiro</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> 2023 – Mar/2024</span>
+                  <span class="timeline-badge military">Militar</span>
+                </div>
+              </div>
+
+              <p class="timeline-summary">
+                Atuação em ambiente operacional crítico com alta exigência de disponibilidade e
+                confidencialidade, na área de telemática e comunicações seguras.
+              </p>
+
+              <ul class="timeline-achievements">
+                <li>
+                  <span class="ach-icon"><i class="fas fa-wifi" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Infraestrutura de Redes e Comunicação:</strong> Suporte, manutenção e operação
+                    de infraestrutura de redes em ambiente de missão crítica, assegurando conectividade
+                    e disponibilidade contínua para operações militares.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-satellite-dish" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Comunicações Seguras:</strong> Operação de sistemas de comunicação com protocolos
+                    de segurança e sigilo, garantindo a integridade das informações em transmissões sensíveis.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Continuidade Operacional:</strong> Apoio direto à continuidade das operações
+                    de telemática em situações de alta pressão, desenvolvendo capacidade de resposta
+                    rápida e tomada de decisão sob stress.
+                  </div>
+                </li>
+              </ul>
+
+              <div class="timeline-tags">
+                <span class="tag">Telemática</span>
+                <span class="tag">Missão Crítica</span>
+                <span class="tag">Comunicações Seguras</span>
+                <span class="tag">Infraestrutura</span>
+                <span class="tag">Alta Disponibilidade</span>
+              </div>
+
+              <!-- Soft skills militares -->
+              <div class="military-traits">
+                <span><i class="fas fa-medal" aria-hidden="true"></i> Disciplina</span>
+                <span><i class="fas fa-handshake-angle" aria-hidden="true"></i> Confiabilidade</span>
+                <span><i class="fas fa-bolt" aria-hidden="true"></i> Decisão sob Pressão</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experiência 3: Marketing Digital -->
+          <article class="timeline-item reveal delay-2" data-company="MARKETING">
+            <div class="timeline-marker" aria-hidden="true">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div class="timeline-title-group">
+                  <h3 class="job-title">Analista de Marketing Digital</h3>
+                  <p class="company-name">Autônomo / Projetos Próprios</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="timeline-period"><i class="fas fa-calendar-alt" aria-hidden="true"></i> 2022 – 2025</span>
+                  <span class="timeline-badge marketing">Analítico</span>
+                </div>
+              </div>
+
+              <p class="timeline-summary">
+                Atuação em marketing digital que desenvolveu competências analíticas e estratégicas
+                diretamente aplicáveis à segurança da informação.
+              </p>
+
+              <ul class="timeline-achievements">
+                <li>
+                  <span class="ach-icon"><i class="fas fa-chart-bar" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Visão Analítica e Dados:</strong> Interpretação e análise de grandes volumes
+                    de dados de comportamento de usuários, desenvolvendo raciocínio lógico-analítico
+                    aplicável à análise de logs e detecção de anomalias.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-user-lock" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Comportamento e Risco:</strong> Desenvolvimento de habilidade para compreender
+                    padrões de comportamento humano – competência essencial na identificação de engenharia
+                    social, phishing e vetores de ataque baseados em usuários.
+                  </div>
+                </li>
+                <li>
+                  <span class="ach-icon"><i class="fas fa-sitemap" aria-hidden="true"></i></span>
+                  <div>
+                    <strong>Estratégia e Processo:</strong> Planejamento e execução de estratégias digitais
+                    com foco em métricas e resultados – mentalidade diretamente transferível para
+                    gestão de programas de segurança e relatórios de risco.
+                  </div>
+                </li>
+              </ul>
+
+              <div class="timeline-tags">
+                <span class="tag">Análise de Dados</span>
+                <span class="tag">Comportamento de Usuário</span>
+                <span class="tag">Estratégia Digital</span>
+                <span class="tag">Métricas</span>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.timeline -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4 – COMPETÊNCIAS TÉCNICAS
+    ============================================================ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">03 // skills</span>
+          <h2 class="section-title">Competências Técnicas</h2>
+        </header>
+
+        <div class="skills-grid">
+
+          <!-- Bloco: Redes -->
+          <div class="skill-block reveal">
+            <div class="skill-block-header">
+              <i class="fas fa-network-wired" aria-hidden="true"></i>
+              <h3>Redes</h3>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-name">TCP/IP</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+              <li><span class="skill-name">DNS / DHCP</span><div class="skill-bar"><div class="skill-fill" data-level="80"></div></div></li>
+              <li><span class="skill-name">Modelo OSI</span><div class="skill-bar"><div class="skill-fill" data-level="85"></div></div></li>
+              <li><span class="skill-name">VLANs / Switching</span><div class="skill-bar"><div class="skill-fill" data-level="78"></div></div></li>
+              <li><span class="skill-name">Roteamento</span><div class="skill-bar"><div class="skill-fill" data-level="72"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Bloco: Segurança -->
+          <div class="skill-block reveal delay-1">
+            <div class="skill-block-header">
+              <i class="fas fa-shield-alt" aria-hidden="true"></i>
+              <h3>Segurança</h3>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-name">Análise de Vulnerabilidades</span><div class="skill-bar"><div class="skill-fill" data-level="70"></div></div></li>
+              <li><span class="skill-name">Resposta a Incidentes</span><div class="skill-bar"><div class="skill-fill" data-level="72"></div></div></li>
+              <li><span class="skill-name">Hardening</span><div class="skill-bar"><div class="skill-fill" data-level="75"></div></div></li>
+              <li><span class="skill-name">Políticas de SI (PSI)</span><div class="skill-bar"><div class="skill-fill" data-level="80"></div></div></li>
+              <li><span class="skill-name">Controle de Acesso</span><div class="skill-bar"><div class="skill-fill" data-level="78"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Bloco: Ferramentas -->
+          <div class="skill-block reveal delay-2">
+            <div class="skill-block-header">
+              <i class="fas fa-tools" aria-hidden="true"></i>
+              <h3>Ferramentas</h3>
+            </div>
+            <div class="tool-chips">
+              <span class="tool-chip"><i class="fas fa-eye" aria-hidden="true"></i> Wireshark</span>
+              <span class="tool-chip"><i class="fas fa-crosshairs" aria-hidden="true"></i> Nmap</span>
+              <span class="tool-chip"><i class="fas fa-chart-area" aria-hidden="true"></i> Zabbix</span>
+              <span class="tool-chip"><i class="fas fa-bug" aria-hidden="true"></i> Wazuh</span>
+              <span class="tool-chip"><i class="fas fa-filter" aria-hidden="true"></i> Snort</span>
+              <span class="tool-chip"><i class="fas fa-camera" aria-hidden="true"></i> CFTV / DVR</span>
+              <span class="tool-chip"><i class="fas fa-scroll" aria-hidden="true"></i> Syslog</span>
+            </div>
+          </div>
+
+          <!-- Bloco: Sistemas -->
+          <div class="skill-block reveal delay-3">
+            <div class="skill-block-header">
+              <i class="fas fa-server" aria-hidden="true"></i>
+              <h3>Sistemas</h3>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-name">Linux (CLI / Admin)</span><div class="skill-bar"><div class="skill-fill" data-level="75"></div></div></li>
+              <li><span class="skill-name">Windows Server</span><div class="skill-bar"><div class="skill-fill" data-level="70"></div></div></li>
+              <li><span class="skill-name">Active Directory</span><div class="skill-bar"><div class="skill-fill" data-level="65"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Bloco: Monitoramento -->
+          <div class="skill-block reveal delay-4">
+            <div class="skill-block-header">
+              <i class="fas fa-chart-line" aria-hidden="true"></i>
+              <h3>Monitoramento & SOC</h3>
+            </div>
+            <ul class="skill-list">
+              <li><span class="skill-name">SIEM (análise)</span><div class="skill-bar"><div class="skill-fill" data-level="68"></div></div></li>
+              <li><span class="skill-name">Análise de Logs</span><div class="skill-bar"><div class="skill-fill" data-level="72"></div></div></li>
+              <li><span class="skill-name">Detecção de Anomalias</span><div class="skill-bar"><div class="skill-fill" data-level="65"></div></div></li>
+              <li><span class="skill-name">Análise de Eventos</span><div class="skill-bar"><div class="skill-fill" data-level="70"></div></div></li>
+            </ul>
+          </div>
+
+          <!-- Bloco: Em evolução -->
+          <div class="skill-block reveal delay-5">
+            <div class="skill-block-header">
+              <i class="fas fa-rocket" aria-hidden="true"></i>
+              <h3>Em Evolução</h3>
+            </div>
+            <div class="tool-chips">
+              <span class="tool-chip evolving"><i class="fas fa-skull-crossbones" aria-hidden="true"></i> Pentest (eJPT)</span>
+              <span class="tool-chip evolving"><i class="fas fa-terminal" aria-hidden="true"></i> Metasploit</span>
+              <span class="tool-chip evolving"><i class="fas fa-dragon" aria-hidden="true"></i> Kali Linux</span>
+              <span class="tool-chip evolving"><i class="fas fa-code" aria-hidden="true"></i> Python (scripts SI)</span>
+              <span class="tool-chip evolving"><i class="fas fa-cloud-arrow-up" aria-hidden="true"></i> Cloud Security</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5 – LABORATÓRIO DE REDES E SEGURANÇA
+    ============================================================ -->
+    <section id="lab" class="section section-dark section-lab">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">04 // lab</span>
+          <h2 class="section-title">
+            <i class="fas fa-flask" aria-hidden="true"></i> Laboratório de Redes & Segurança
+          </h2>
+          <p class="section-subtitle">Práticas reais de configuração, análise e defesa de redes</p>
+        </header>
+
+        <!-- Tabs de laboratório -->
+        <div class="lab-tabs" role="tablist" aria-label="Laboratórios disponíveis">
+          <button class="lab-tab active" role="tab" aria-selected="true" aria-controls="lab-vlan" data-tab="lab-vlan">
+            <i class="fas fa-sitemap" aria-hidden="true"></i> VLAN
+          </button>
+          <button class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-portsec" data-tab="lab-portsec">
+            <i class="fas fa-lock" aria-hidden="true"></i> Port Security
+          </button>
+          <button class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-acl" data-tab="lab-acl">
+            <i class="fas fa-filter" aria-hidden="true"></i> ACL
+          </button>
+          <button class="lab-tab" role="tab" aria-selected="false" aria-controls="lab-siem" data-tab="lab-siem">
+            <i class="fas fa-chart-bar" aria-hidden="true"></i> SIEM
+          </button>
+        </div>
+
+        <!-- Painel: VLAN -->
+        <div id="lab-vlan" class="lab-panel active" role="tabpanel">
+          <div class="lab-card reveal">
+            <div class="lab-info-grid">
+              <div class="lab-info-item">
+                <strong><i class="fas fa-bullseye" aria-hidden="true"></i> Objetivo</strong>
+                <p>Isolar segmentos de rede usando VLANs para limitar o tráfego de broadcast e melhorar a segurança entre departamentos.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-map" aria-hidden="true"></i> Cenário</strong>
+                <p>Empresa com 3 departamentos: TI (VLAN 10), Financeiro (VLAN 20) e Administrativo (VLAN 30). Cada VLAN isolada para evitar acesso cruzado não autorizado.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-check-circle" aria-hidden="true"></i> Resultado Esperado</strong>
+                <p>Hosts na VLAN 10 não podem se comunicar diretamente com VLAN 20, reduzindo a superfície de ataque lateral.</p>
+              </div>
+            </div>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="code-lang">Cisco IOS – Switch Configuration</span>
+                <button class="copy-btn" data-target="code-vlan" aria-label="Copiar código">
+                  <i class="fas fa-copy" aria-hidden="true"></i> Copiar
+                </button>
+              </div>
+              <pre id="code-vlan"><code><span class="c-comment">! ===== Criação das VLANs =====</span>
+Switch> <span class="c-cmd">enable</span>
+Switch# <span class="c-cmd">configure terminal</span>
+
+<span class="c-comment">! Criando VLAN 10 - TI</span>
+Switch(config)# <span class="c-cmd">vlan 10</span>
+Switch(config-vlan)# <span class="c-cmd">name TI</span>
+Switch(config-vlan)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! Criando VLAN 20 - Financeiro</span>
+Switch(config)# <span class="c-cmd">vlan 20</span>
+Switch(config-vlan)# <span class="c-cmd">name Financeiro</span>
+Switch(config-vlan)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! Criando VLAN 30 - Administrativo</span>
+Switch(config)# <span class="c-cmd">vlan 30</span>
+Switch(config-vlan)# <span class="c-cmd">name Administrativo</span>
+Switch(config-vlan)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! ===== Atribuindo portas às VLANs =====</span>
+<span class="c-comment">! Portas Fa0/1-8 → VLAN 10 (TI)</span>
+Switch(config)# <span class="c-cmd">interface range FastEthernet 0/1 - 8</span>
+Switch(config-if-range)# <span class="c-cmd">switchport mode access</span>
+Switch(config-if-range)# <span class="c-cmd">switchport access vlan 10</span>
+Switch(config-if-range)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! Portas Fa0/9-16 → VLAN 20 (Financeiro)</span>
+Switch(config)# <span class="c-cmd">interface range FastEthernet 0/9 - 16</span>
+Switch(config-if-range)# <span class="c-cmd">switchport mode access</span>
+Switch(config-if-range)# <span class="c-cmd">switchport access vlan 20</span>
+Switch(config-if-range)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! ===== Verificação =====</span>
+Switch# <span class="c-cmd">show vlan brief</span>
+Switch# <span class="c-cmd">show interfaces trunk</span></code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Painel: Port Security -->
+        <div id="lab-portsec" class="lab-panel" role="tabpanel" hidden>
+          <div class="lab-card reveal">
+            <div class="lab-info-grid">
+              <div class="lab-info-item">
+                <strong><i class="fas fa-bullseye" aria-hidden="true"></i> Objetivo</strong>
+                <p>Restringir o acesso físico à rede limitando quais endereços MAC podem se conectar a cada porta do switch, prevenindo dispositivos não autorizados.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-map" aria-hidden="true"></i> Cenário</strong>
+                <p>Ataque de "rogue device" – um usuário conecta um dispositivo não autorizado a uma porta de rede. Port Security bloqueia a conexão e alerta o administrador.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-check-circle" aria-hidden="true"></i> Resultado Esperado</strong>
+                <p>Dispositivos com MAC não cadastrado são bloqueados e a violação é registrada. A porta entra em modo shutdown automaticamente.</p>
+              </div>
+            </div>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="code-lang">Cisco IOS – Port Security</span>
+                <button class="copy-btn" data-target="code-portsec" aria-label="Copiar código">
+                  <i class="fas fa-copy" aria-hidden="true"></i> Copiar
+                </button>
+              </div>
+              <pre id="code-portsec"><code><span class="c-comment">! ===== Configurando Port Security =====</span>
+Switch(config)# <span class="c-cmd">interface FastEthernet 0/1</span>
+
+<span class="c-comment">! Definir porta como access (obrigatório para port-security)</span>
+Switch(config-if)# <span class="c-cmd">switchport mode access</span>
+
+<span class="c-comment">! Ativar Port Security</span>
+Switch(config-if)# <span class="c-cmd">switchport port-security</span>
+
+<span class="c-comment">! Máximo de 1 endereço MAC por porta</span>
+Switch(config-if)# <span class="c-cmd">switchport port-security maximum 1</span>
+
+<span class="c-comment">! Sticky: aprender automaticamente o MAC conectado e salvar</span>
+Switch(config-if)# <span class="c-cmd">switchport port-security mac-address sticky</span>
+
+<span class="c-comment">! Ação em caso de violação: shutdown da porta</span>
+Switch(config-if)# <span class="c-cmd">switchport port-security violation shutdown</span>
+
+Switch(config-if)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! ===== Verificação e Monitoramento =====</span>
+Switch# <span class="c-cmd">show port-security interface FastEthernet 0/1</span>
+Switch# <span class="c-cmd">show port-security address</span>
+
+<span class="c-comment">! ===== Recuperar porta bloqueada após violação =====</span>
+Switch(config)# <span class="c-cmd">interface FastEthernet 0/1</span>
+Switch(config-if)# <span class="c-cmd">shutdown</span>
+Switch(config-if)# <span class="c-cmd">no shutdown</span></code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Painel: ACL -->
+        <div id="lab-acl" class="lab-panel" role="tabpanel" hidden>
+          <div class="lab-card reveal">
+            <div class="lab-info-grid">
+              <div class="lab-info-item">
+                <strong><i class="fas fa-bullseye" aria-hidden="true"></i> Objetivo</strong>
+                <p>Criar listas de controle de acesso para filtrar tráfego entre redes, permitindo apenas comunicação autorizada e bloqueando acessos não permitidos.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-map" aria-hidden="true"></i> Cenário</strong>
+                <p>Rede Financeira (192.168.20.0/24) não pode acessar a rede de TI (192.168.10.0/24) diretamente. A ACL é aplicada no roteador para bloquear esse tráfego.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-check-circle" aria-hidden="true"></i> Resultado Esperado</strong>
+                <p>Pacotes da VLAN 20 em direção à VLAN 10 são descartados pelo roteador. Tráfego legítimo (ex: para internet) continua funcionando normalmente.</p>
+              </div>
+            </div>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="code-lang">Cisco IOS – ACL Estendida</span>
+                <button class="copy-btn" data-target="code-acl" aria-label="Copiar código">
+                  <i class="fas fa-copy" aria-hidden="true"></i> Copiar
+                </button>
+              </div>
+              <pre id="code-acl"><code><span class="c-comment">! ===== ACL Estendida – Bloquear VLAN 20 → VLAN 10 =====</span>
+Router(config)# <span class="c-cmd">ip access-list extended BLOCK_FIN_TO_TI</span>
+
+<span class="c-comment">! Bloquear TODO tráfego da rede Financeiro para a rede TI</span>
+Router(config-ext-nacl)# <span class="c-cmd">deny ip 192.168.20.0 0.0.0.255 192.168.10.0 0.0.0.255</span>
+
+<span class="c-comment">! Permitir todo o restante do tráfego (regra implícita de deny seria
+! aplicada sem essa linha, mas é boa prática explicitar)</span>
+Router(config-ext-nacl)# <span class="c-cmd">permit ip any any</span>
+Router(config-ext-nacl)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! ===== Aplicando ACL na interface =====</span>
+<span class="c-comment">! Aplicar na interface da VLAN 20 (entrada)</span>
+Router(config)# <span class="c-cmd">interface GigabitEthernet 0/0.20</span>
+Router(config-subif)# <span class="c-cmd">ip access-group BLOCK_FIN_TO_TI in</span>
+Router(config-subif)# <span class="c-cmd">exit</span>
+
+<span class="c-comment">! ===== Verificação =====</span>
+Router# <span class="c-cmd">show ip access-lists</span>
+Router# <span class="c-cmd">show ip interface GigabitEthernet 0/0.20</span>
+
+<span class="c-comment">! ===== Teste (do PC na rede Financeiro) =====</span>
+<span class="c-comment">! ping 192.168.10.1  →  deve falhar (bloqueado pela ACL)</span>
+<span class="c-comment">! ping 8.8.8.8       →  deve funcionar (internet permitida)</span></code></pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- Painel: SIEM -->
+        <div id="lab-siem" class="lab-panel" role="tabpanel" hidden>
+          <div class="lab-card reveal">
+            <div class="lab-info-grid">
+              <div class="lab-info-item">
+                <strong><i class="fas fa-bullseye" aria-hidden="true"></i> Objetivo</strong>
+                <p>Configurar coleta e análise centralizada de logs utilizando Wazuh como SIEM para detecção de eventos de segurança em tempo real.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-map" aria-hidden="true"></i> Cenário</strong>
+                <p>Servidor Linux com tentativas de brute force via SSH. O Wazuh detecta múltiplas falhas de autenticação e gera alertas de nível crítico automaticamente.</p>
+              </div>
+              <div class="lab-info-item">
+                <strong><i class="fas fa-check-circle" aria-hidden="true"></i> Resultado Esperado</strong>
+                <p>Evento correlacionado no dashboard do Wazuh com alerta gerado, IP de origem identificado e possibilidade de bloqueio automático via Active Response.</p>
+              </div>
+            </div>
+            <div class="code-block">
+              <div class="code-header">
+                <span class="code-lang">Wazuh – Regra de Detecção + Script de Resposta</span>
+                <button class="copy-btn" data-target="code-siem" aria-label="Copiar código">
+                  <i class="fas fa-copy" aria-hidden="true"></i> Copiar
+                </button>
+              </div>
+              <pre id="code-siem"><code><span class="c-comment"># ===== Verificar log de autenticação SSH =====</span>
+$ <span class="c-cmd">tail -f /var/log/auth.log | grep "Failed password"</span>
+
+<span class="c-comment"># Exemplo de saída suspeita:</span>
+<span class="c-string">Jan 15 10:23:41 server sshd[1234]: Failed password for root from 192.168.1.100 port 4522</span>
+<span class="c-string">Jan 15 10:23:42 server sshd[1234]: Failed password for root from 192.168.1.100 port 4523</span>
+<span class="c-string">Jan 15 10:23:43 server sshd[1234]: Failed password for root from 192.168.1.100 port 4524</span>
+
+<span class="c-comment"># ===== Regra no Wazuh (ossec.conf) =====</span>
+<span class="c-comment"># Arquivo: /var/ossec/etc/rules/local_rules.xml</span>
+
+&lt;<span class="c-cmd">group name="sshd,authentication_failures"</span>&gt;
+  &lt;<span class="c-cmd">rule id="100200" level="10" frequency="5" timeframe="60"</span>&gt;
+    &lt;<span class="c-cmd">if_matched_sid</span>&gt;5716&lt;/<span class="c-cmd">if_matched_sid</span>&gt;
+    &lt;<span class="c-cmd">description</span>&gt;Brute Force SSH: 5+ tentativas em 60s&lt;/<span class="c-cmd">description</span>&gt;
+    &lt;<span class="c-cmd">group</span>&gt;authentication_failures,pci_dss_10.2.4&lt;/<span class="c-cmd">group</span>&gt;
+  &lt;/<span class="c-cmd">rule</span>&gt;
+&lt;/<span class="c-cmd">group</span>&gt;
+
+<span class="c-comment"># ===== Active Response – Bloquear IP automaticamente =====</span>
+<span class="c-comment"># Em ossec.conf, adicionar bloco de active-response:</span>
+
+&lt;<span class="c-cmd">active-response</span>&gt;
+  &lt;<span class="c-cmd">command</span>&gt;firewall-drop&lt;/<span class="c-cmd">command</span>&gt;
+  &lt;<span class="c-cmd">location</span>&gt;local&lt;/<span class="c-cmd">location</span>&gt;
+  &lt;<span class="c-cmd">rules_id</span>&gt;100200&lt;/<span class="c-cmd">rules_id</span>&gt;
+  &lt;<span class="c-cmd">timeout</span>&gt;600&lt;/<span class="c-cmd">timeout</span>&gt;  <span class="c-comment">&lt;!-- Bloquear por 10 minutos --&gt;</span>
+&lt;/<span class="c-cmd">active-response</span>&gt;
+
+<span class="c-comment"># ===== Verificar IPs bloqueados =====</span>
+$ <span class="c-cmd">iptables -L INPUT -n | grep DROP</span></code></pre>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 6 – PROJETOS
+    ============================================================ -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">05 // projects</span>
+          <h2 class="section-title">Projetos</h2>
+          <p class="section-subtitle">Práticas aplicadas em ambientes controlados e simulações reais</p>
+        </header>
+
+        <div class="projects-grid">
+
+          <!-- Projeto 1 -->
+          <article class="project-card reveal">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="fas fa-magnifying-glass-chart" aria-hidden="true"></i></div>
+              <span class="project-status done">Concluído</span>
+            </div>
+            <h3 class="project-title">Análise de Tráfego com Wireshark</h3>
+            <p class="project-desc">
+              Captura e análise de tráfego de rede para identificação de padrões suspeitos,
+              protocolos inseguros e potenciais vazamentos de dados em ambiente de laboratório.
+            </p>
+            <div class="project-tech">
+              <span>Wireshark</span><span>TCP/IP</span><span>Análise de Pacotes</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-badge"><i class="fas fa-flask" aria-hidden="true"></i> Lab Prático</span>
+            </div>
+          </article>
+
+          <!-- Projeto 2 -->
+          <article class="project-card reveal delay-1">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="fas fa-shield-virus" aria-hidden="true"></i></div>
+              <span class="project-status wip">Em Progresso</span>
+            </div>
+            <h3 class="project-title">Simulação de Ataque e Defesa</h3>
+            <p class="project-desc">
+              Ambiente de laboratório virtualizado com Kali Linux (Red Team) vs sistema-alvo com
+              Wazuh + regras customizadas (Blue Team). Documentação de TTPs e contramedidas.
+            </p>
+            <div class="project-tech">
+              <span>Kali Linux</span><span>Wazuh</span><span>Nmap</span><span>MITRE ATT&CK</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-badge wip"><i class="fas fa-spinner" aria-hidden="true"></i> Em desenvolvimento</span>
+            </div>
+          </article>
+
+          <!-- Projeto 3 -->
+          <article class="project-card reveal delay-2">
+            <div class="project-card-header">
+              <div class="project-icon"><i class="fas fa-linux" aria-hidden="true"></i></div>
+              <span class="project-status done">Concluído</span>
+            </div>
+            <h3 class="project-title">Hardening de Linux Server</h3>
+            <p class="project-desc">
+              Checklist e script de hardening para servidor Ubuntu: desabilitar serviços desnecessários,
+              configurar firewall (UFW), gerenciar sudo, configurar fail2ban e auditd.
+            </p>
+            <div class="project-tech">
+              <span>Linux</span><span>UFW</span><span>fail2ban</span><span>auditd</span><span>SSH</span>
+            </div>
+            <div class="project-actions">
+              <span class="project-badge"><i class="fas fa-flask" aria-hidden="true"></i> Lab Prático</span>
+            </div>
+          </article>
+
+          <!-- Projeto 4 – placeholder -->
+          <article class="project-card project-card-placeholder reveal delay-3">
+            <div class="project-icon-placeholder">
+              <i class="fas fa-plus" aria-hidden="true"></i>
+            </div>
+            <p>Novo projeto em breve</p>
+            <span class="project-hint">// Adicione seus projetos editando o index.html</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 7 – EDUCAÇÃO E CERTIFICAÇÕES
+    ============================================================ -->
+    <section id="education" class="section section-dark">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">06 // education</span>
+          <h2 class="section-title">Educação & Certificações</h2>
+        </header>
+
+        <div class="education-grid">
+
+          <div class="cert-card reveal">
+            <div class="cert-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>Cisco Networking Essentials</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+              <p class="cert-desc">Fundamentos de redes, modelo OSI, TCP/IP, roteamento e switching básico.</p>
+              <span class="cert-badge completed">Concluído</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-1">
+            <div class="cert-icon"><i class="fab fa-google" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>Google Cybersecurity Certificate</h3>
+              <p class="cert-issuer">Google / Coursera</p>
+              <p class="cert-desc">Fundamentos de cibersegurança, resposta a incidentes, SIEM e análise de ameaças.</p>
+              <span class="cert-badge completed">Concluído</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-2">
+            <div class="cert-icon"><i class="fab fa-linux" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>Linux Essentials</h3>
+              <p class="cert-issuer">Curso Profissionalizante</p>
+              <p class="cert-desc">Administração de sistemas Linux, linha de comando, permissões e gerenciamento de processos.</p>
+              <span class="cert-badge completed">Concluído</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-3">
+            <div class="cert-icon"><i class="fas fa-language" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>Inglês Técnico</h3>
+              <p class="cert-issuer">Intermediário / Avançado</p>
+              <p class="cert-desc">Leitura e compreensão de documentações técnicas, CVEs, relatórios de segurança e padrões internacionais.</p>
+              <span class="cert-badge completed">Em Progresso</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-4 cert-card-highlight">
+            <div class="cert-icon"><i class="fas fa-skull-crossbones" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>eJPT – eLearnSecurity Junior Penetration Tester</h3>
+              <p class="cert-issuer">INE Security / eLearnSecurity</p>
+              <p class="cert-desc">Certificação prática de penetration testing: reconhecimento, exploração, pós-exploração e relatório.</p>
+              <span class="cert-badge in-progress">Em Preparação</span>
+            </div>
+          </div>
+
+          <div class="cert-card reveal delay-5">
+            <div class="cert-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
+            <div class="cert-info">
+              <h3>CompTIA Security+</h3>
+              <p class="cert-issuer">CompTIA</p>
+              <p class="cert-desc">Planejamento futuro: certificação internacional de referência para profissionais de segurança.</p>
+              <span class="cert-badge planned">Planejado</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 8 – CONTEÚDO / DICAS DE SEGURANÇA
+    ============================================================ -->
+    <section id="blog" class="section">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">07 // content</span>
+          <h2 class="section-title">Dicas de Segurança</h2>
+          <p class="section-subtitle">Boas práticas e conhecimento aplicado</p>
+        </header>
+
+        <div class="blog-grid">
+
+          <article class="blog-card reveal">
+            <div class="blog-card-icon"><i class="fas fa-key" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Autenticação</span>
+              <h3>Boas Práticas de Senha</h3>
+              <p>Senhas fracas são a principal porta de entrada em ataques. Use senhas longas (+12 caracteres), misture letras, números e símbolos, nunca reutilize credenciais e adote um gerenciador de senhas confiável.</p>
+              <div class="blog-tips">
+                <span>✅ Use MFA em todas as contas</span>
+                <span>✅ Senhas únicas por serviço</span>
+                <span>❌ Evite dados pessoais na senha</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card reveal delay-1">
+            <div class="blog-card-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Continuidade</span>
+              <h3>Backup Corporativo</h3>
+              <p>Siga a regra 3-2-1: 3 cópias dos dados, em 2 mídias diferentes, sendo 1 offsite. Teste regularmente a restauração — um backup não testado é apenas esperança.</p>
+              <div class="blog-tips">
+                <span>✅ Backup automatizado e agendado</span>
+                <span>✅ Cópia offsite / cloud</span>
+                <span>✅ Teste de restauração trimestral</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card reveal delay-2">
+            <div class="blog-card-icon"><i class="fas fa-fish" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Engenharia Social</span>
+              <h3>Identificando Phishing</h3>
+              <p>Phishing é responsável por +80% das violações de dados. Verifique sempre o remetente, suspeite de urgência artificial, nunca clique em links sem verificar a URL real e reporte e-mails suspeitos ao TI.</p>
+              <div class="blog-tips">
+                <span>✅ Passe o mouse sobre links antes de clicar</span>
+                <span>✅ Verifique domínio do remetente</span>
+                <span>❌ Nunca forneça credenciais por e-mail</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card reveal delay-3">
+            <div class="blog-card-icon"><i class="fas fa-arrows-rotate" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Gestão de Patches</span>
+              <h3>Atualizações e Patches</h3>
+              <p>Vulnerabilidades conhecidas com patches disponíveis são exploradas em massa. Mantenha sistemas, firmwares e softwares atualizados. Implante um processo formal de gestão de patches com janelas de manutenção.</p>
+              <div class="blog-tips">
+                <span>✅ Inventário de ativos atualizado</span>
+                <span>✅ Patch crítico em até 72h</span>
+                <span>✅ Ambiente de testes antes da produção</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="blog-card reveal delay-4">
+            <div class="blog-card-icon"><i class="fas fa-wifi" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Redes</span>
+              <h3>Segurança Básica de Redes</h3>
+              <p>Segmente sua rede com VLANs, use WPA3 no Wi-Fi corporativo, desabilite protocolos legados (Telnet, FTP), implemente 802.1X para autenticação de dispositivos e monitore o tráfego com IDS/IPS.</p>
+              <div class="blog-tips">
+                <span>✅ Segregação de rede (VLANs)</span>
+                <span>✅ Desabilitar portas não usadas</span>
+                <span>✅ Monitoramento contínuo de tráfego</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card de CTA adicional -->
+          <article class="blog-card blog-card-cta reveal delay-5">
+            <div class="blog-card-icon"><i class="fas fa-rss" aria-hidden="true"></i></div>
+            <div class="blog-card-content">
+              <span class="blog-tag">Em Breve</span>
+              <h3>Mais Conteúdo em Breve</h3>
+              <p>Estou preparando artigos sobre análise de malware, CTF writeups, configuração de honeypots e mais. Fique conectado!</p>
+              <a href="#contact" class="btn btn-ghost btn-sm">
+                <i class="fas fa-bell" aria-hidden="true"></i> Entrar em Contato
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 9 – CONTATO
+    ============================================================ -->
+    <section id="contact" class="section section-dark">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">08 // contact</span>
+          <h2 class="section-title">Contato</h2>
+          <p class="section-subtitle">Vamos conversar sobre segurança, oportunidades ou colaborações</p>
+        </header>
+
+        <div class="contact-grid">
+
+          <div class="contact-info reveal">
+            <h3 class="contact-subtitle">// Informações de Contato</h3>
+            <div class="contact-links">
+              <a href="mailto:rafaelmarques@email.com" class="contact-link-item">
+                <div class="contact-link-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <strong>E-mail</strong>
+                  <!-- ✏️ EDITAR: Substitua pelo seu e-mail real -->
+                  <p>rafaelmarques@email.com</p>
+                </div>
+              </a>
+              <a href="https://linkedin.com/in/rafael-marques" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-link-icon"><i class="fab fa-linkedin" aria-hidden="true"></i></div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <!-- ✏️ EDITAR: Substitua pela sua URL do LinkedIn -->
+                  <p>linkedin.com/in/rafael-marques</p>
+                </div>
+              </a>
+              <a href="https://github.com/rafaelmarques-sec" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <div class="contact-link-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
+                <div>
+                  <strong>GitHub</strong>
+                  <!-- ✏️ EDITAR: Substitua pelo seu GitHub real -->
+                  <p>github.com/rafaelmarques-sec</p>
+                </div>
+              </a>
+              <div class="contact-link-item no-link">
+                <div class="contact-link-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                <div>
+                  <strong>Localização</strong>
+                  <p>Jundiaí – SP, Brasil</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal delay-1">
+            <h3 class="contact-subtitle">// Enviar Mensagem</h3>
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Nome</label>
+                <input type="text" id="contact-name" name="name" placeholder="Seu nome" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-email">E-mail</label>
+                <input type="email" id="contact-email" name="email" placeholder="seu@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-subject">Assunto</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Oportunidade / Colaboração / Dúvida" />
+              </div>
+              <div class="form-group">
+                <label for="contact-message">Mensagem</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Sua mensagem..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i> Enviar Mensagem
+              </button>
+              <p class="form-note">
+                <i class="fas fa-info-circle" aria-hidden="true"></i>
+                Este é um portfólio estático. O formulário abre seu cliente de e-mail padrão.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-left">
+          <a href="#home" class="nav-logo">
+            <span class="logo-bracket">&lt;</span>RM<span class="logo-bracket">/&gt;</span>
+          </a>
+          <p>Rafael Marques · Segurança da Informação & Infraestrutura</p>
+          <p class="footer-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Jundiaí – SP · Brasil</p>
+        </div>
+        <div class="footer-right">
+          <div class="footer-social">
+            <a href="mailto:rafaelmarques@email.com" aria-label="E-mail"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/in/rafael-marques" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+            <a href="https://github.com/rafaelmarques-sec" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+          </div>
+          <p class="footer-copy">© <span id="footer-year"></span> Rafael Marques. Feito com <i class="fas fa-heart" aria-hidden="true"></i> e <i class="fas fa-terminal" aria-hidden="true"></i></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão voltar ao topo -->
+  <button id="back-to-top" aria-label="Voltar ao topo">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- JavaScript principal -->
+  <script src="script.js"></script>
+</body>
+</html>
